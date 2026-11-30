@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Filled per language by js/i18n.js -->
+    <title data-i18n-title>Home | Akbota Abylkakova</title>
+    <meta name="description" content="Personal portfolio of Akbota Abylkakova, Information Systems student at KBTU." data-i18n-meta-description>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n>skip_link</a>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav__brand" href="index.html">Akbota Abylkakova</a>
+
+        <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria-label aria-label="menu">
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="sr-only" data-i18n>menu</span>
+        </button>
+
+        <div class="nav__panel" id="nav-menu">
+          <ul class="nav__links">
+            <li><a href="index.html" data-i18n>nav_home</a></li>
+            <li><a href="education.html" data-i18n>nav_education</a></li>
+            <li><a href="subjects.html" data-i18n>nav_subjects</a></li>
+            <li><a href="projects.html" data-i18n>nav_projects</a></li>
+            <li><a href="skills.html" data-i18n>nav_skills</a></li>
+            <li><a href="interests.html" data-i18n>nav_interests</a></li>
+            <li><a href="plans.html" data-i18n>nav_plans</a></li>
+            <li><a href="contact.html" data-i18n>nav_contact</a></li>
+          </ul>
+          <!-- Language switcher: visible on every page, compact on mobile -->
+          <div class="lang-switch" role="group" data-i18n-aria-label aria-label="language">
+            <button class="lang-switch__btn" type="button" data-lang="kk">KK</button>
+            <button class="lang-switch__btn" type="button" data-lang="ru">RU</button>
+            <button class="lang-switch__btn" type="button" data-lang="en">EN</button>
+            <button class="lang-switch__btn" type="button" data-lang="tr">TR</button>
+            <button class="lang-switch__btn" type="button" data-lang="fr">FR</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Intro -->
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__text reveal">
+            <p class="hero__eyebrow" data-i18n>hero_eyebrow</p>
+            <h1 data-i18n>home_h1</h1>
+            <p class="hero__lead" data-i18n>home_lead</p>
+            <p class="hero__body" data-i18n>home_body</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="projects.html" data-i18n>btn_projects</a>
+              <a class="btn btn--ghost" href="contact.html" data-i18n>btn_contact</a>
+            </div>
+          </div>
+          <div class="hero__figure reveal" aria-hidden="true">
+            <div class="avatar">
+              <span>AA</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick facts -->
+      <section class="section">
+        <div class="container">
+          <div class="cards cards--3">
+            <article class="card reveal">
+              <h2 class="card__title" data-i18n>home_fact_study_title</h2>
+              <p data-i18n>home_fact_study_text</p>
+            </article>
+            <article class="card reveal">
+              <h2 class="card__title" data-i18n>home_fact_langs_title</h2>
+              <p data-i18n>home_fact_langs_text</p>
+            </article>
+            <article class="card reveal">
+              <h2 class="card__title" data-i18n>home_fact_gold_title</h2>
+              <p data-i18n>home_fact_gold_text</p>
+            </article>
+          </div>
+          <p class="section__more reveal">
+            <a class="link-arrow" href="education.html"><span data-i18n>home_more_about</span> <span aria-hidden="true">&rarr;</span></a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <p data-i18n>footer_line</p>
+        <p class="footer__lang-note" data-i18n>footer_privacy_note</p>
+      </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
