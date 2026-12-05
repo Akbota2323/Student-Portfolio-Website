@@ -1,17 +1,17 @@
 flowchart TB
   subgraph Mobile[Mobile 375 px, menu closed]
     direction TB
-    HD[Header: name | menu button]
-    HE[Hero: name and text]
-    C1[Card: Studies]
-    C2[Card: Site languages]
-    FT[Footer]
+    HD["Header: name / menu button"]
+    HE["Hero: name and text"]
+    C1["Card: Studies"]
+    C2["Card: Site languages"]
+    FT["Footer"]
     HD --> HE --> C1 --> C2 --> FT
   end
   subgraph MobileMenu[Mobile 375 px, menu open]
     direction TB
-    M1[Header: name | menu button]
-    M2[Links: Home Education Subjects Projects Skills Interests Plans Contact]
-    M3[Language buttons KK RU EN TR FR]
+    M1["Header: name / menu button"]
+    M2["Links: Home Education Subjects Projects Skills Interests Plans Contact"]
+    M3["Language buttons KK RU EN TR FR"]
     M1 --> M2 --> M3
   end
