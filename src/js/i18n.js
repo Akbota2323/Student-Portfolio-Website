@@ -37,6 +37,18 @@
         nodes[i].textContent = dict[key];
       }
     }
+    // alt text (the current alt value is the key, e.g. "int_reading_alt")
+    var imgs = document.querySelectorAll("[data-i18n-alt]");
+    for (var m = 0; m < imgs.length; m++) {
+      var akey = imgs[m].getAttribute("data-key-alt");
+      if (!akey) {
+        akey = imgs[m].getAttribute("alt");
+        imgs[m].setAttribute("data-key-alt", akey);
+      }
+      if (dict[akey] !== undefined) {
+        imgs[m].setAttribute("alt", dict[akey]);
+      }
+    }
     // aria-label values (the current aria-label is the key, e.g. "menu", "language")
     var labelled = document.querySelectorAll("[data-i18n-aria-label]");
     for (var a = 0; a < labelled.length; a++) {
@@ -68,7 +80,7 @@
   }
 
   function load(lang) {
-    fetch("i18n/" + lang + ".json", { headers: { "Accept": "application/json" } })
+    fetch("i18n/" + lang + ".json", { cache: "no-cache", headers: { "Accept": "application/json" } })
       .then(function (res) {
         if (!res.ok) { throw new Error("HTTP " + res.status); }
         return res.json();

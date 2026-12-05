@@ -16,7 +16,7 @@
       <nav class="nav" aria-label="Main navigation">
         <a class="nav__brand" href="index.html">Akbota Abylkakova</a>
 
-        <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria-label aria-label="menu">
+        <button class="nav__toggle" id="nav-toggle" data-testid="menu" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria-label aria-label="menu">
           <span class="nav__toggle-bar" aria-hidden="true"></span>
           <span class="nav__toggle-bar" aria-hidden="true"></span>
           <span class="nav__toggle-bar" aria-hidden="true"></span>
@@ -36,11 +36,11 @@
           </ul>
           <!-- Language switcher: visible on every page, compact on mobile -->
           <div class="lang-switch" role="group" data-i18n-aria-label aria-label="language">
-            <button class="lang-switch__btn" type="button" data-lang="kk">KK</button>
-            <button class="lang-switch__btn" type="button" data-lang="ru">RU</button>
-            <button class="lang-switch__btn" type="button" data-lang="en">EN</button>
-            <button class="lang-switch__btn" type="button" data-lang="tr">TR</button>
-            <button class="lang-switch__btn" type="button" data-lang="fr">FR</button>
+            <button class="lang-switch__btn" type="button" data-lang="kk" data-testid="lang-kk">KK</button>
+            <button class="lang-switch__btn" type="button" data-lang="ru" data-testid="lang-ru">RU</button>
+            <button class="lang-switch__btn" type="button" data-lang="en" data-testid="lang-en">EN</button>
+            <button class="lang-switch__btn" type="button" data-lang="tr" data-testid="lang-tr">TR</button>
+            <button class="lang-switch__btn" type="button" data-lang="fr" data-testid="lang-fr">FR</button>
           </div>
         </div>
       </nav>
@@ -48,7 +48,7 @@
 
     <main id="main">
       <!-- Intro -->
-      <section class="hero">
+      <section class="hero" data-section="intro">
         <div class="container hero__inner">
           <div class="hero__text reveal">
             <p class="hero__eyebrow" data-i18n>hero_eyebrow</p>
@@ -71,7 +71,7 @@
       <!-- Quick facts -->
       <section class="section">
         <div class="container">
-          <div class="cards cards--3">
+          <div class="cards cards--2">
             <article class="card reveal">
               <h2 class="card__title" data-i18n>home_fact_study_title</h2>
               <p data-i18n>home_fact_study_text</p>
@@ -79,10 +79,6 @@
             <article class="card reveal">
               <h2 class="card__title" data-i18n>home_fact_langs_title</h2>
               <p data-i18n>home_fact_langs_text</p>
-            </article>
-            <article class="card reveal">
-              <h2 class="card__title" data-i18n>home_fact_gold_title</h2>
-              <p data-i18n>home_fact_gold_text</p>
             </article>
           </div>
           <p class="section__more reveal">

@@ -14,7 +14,7 @@
     <header class="site-header">
       <nav class="nav" aria-label="Main navigation">
         <a class="nav__brand" href="index.html">Akbota Abylkakova</a>
-        <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria-label aria-label="menu">
+        <button class="nav__toggle" id="nav-toggle" data-testid="menu" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria-label aria-label="menu">
           <span class="nav__toggle-bar" aria-hidden="true"></span>
           <span class="nav__toggle-bar" aria-hidden="true"></span>
           <span class="nav__toggle-bar" aria-hidden="true"></span>
@@ -32,11 +32,11 @@
             <li><a href="contact.html" data-i18n>nav_contact</a></li>
           </ul>
           <div class="lang-switch" role="group" data-i18n-aria-label aria-label="language">
-            <button class="lang-switch__btn" type="button" data-lang="kk">KK</button>
-            <button class="lang-switch__btn" type="button" data-lang="ru">RU</button>
-            <button class="lang-switch__btn" type="button" data-lang="en">EN</button>
-            <button class="lang-switch__btn" type="button" data-lang="tr">TR</button>
-            <button class="lang-switch__btn" type="button" data-lang="fr">FR</button>
+            <button class="lang-switch__btn" type="button" data-lang="kk" data-testid="lang-kk">KK</button>
+            <button class="lang-switch__btn" type="button" data-lang="ru" data-testid="lang-ru">RU</button>
+            <button class="lang-switch__btn" type="button" data-lang="en" data-testid="lang-en">EN</button>
+            <button class="lang-switch__btn" type="button" data-lang="tr" data-testid="lang-tr">TR</button>
+            <button class="lang-switch__btn" type="button" data-lang="fr" data-testid="lang-fr">FR</button>
           </div>
         </div>
       </nav>
@@ -50,18 +50,20 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section" data-section="projects">
         <div class="container">
           <div class="cards cards--2">
             <article class="card card--project reveal">
               <h2 data-i18n>prj_oop_title</h2>
               <p class="card__meta" data-i18n>prj_oop_meta</p>
               <p data-i18n>prj_oop_text</p>
+              <p><a class="link-arrow" href="https://github.com/ayaubbb/OOP-PROJECT" target="_blank" rel="noopener noreferrer" data-i18n>prj_view_code</a></p>
             </article>
             <article class="card card--project reveal">
               <h2 data-i18n>prj_web_title</h2>
               <p class="card__meta" data-i18n>prj_web_meta</p>
               <p data-i18n>prj_web_text</p>
+              <p><a class="link-arrow" href="https://github.com/Akbota2323/Web-Project" target="_blank" rel="noopener noreferrer" data-i18n>prj_view_code</a></p>
             </article>
             <article class="card card--project reveal">
               <h2 data-i18n>prj_se_title</h2>
@@ -72,6 +74,12 @@
               <h2 data-i18n>prj_bis_title</h2>
               <p class="card__meta" data-i18n>prj_bis_meta</p>
               <p data-i18n>prj_bis_text</p>
+              <p><a class="link-arrow" href="https://github.com/Azamatkyzy24/flex-booking-club" target="_blank" rel="noopener noreferrer" data-i18n>prj_view_code</a></p>
+            </article>
+            <article class="card card--project reveal">
+              <h2 data-i18n>prj_ml_title</h2>
+              <p class="card__meta" data-i18n>prj_ml_meta</p>
+              <p data-i18n>prj_ml_text</p>
             </article>
           </div>
         </div>

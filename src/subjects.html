@@ -14,7 +14,7 @@
     <header class="site-header">
       <nav class="nav" aria-label="Main navigation">
         <a class="nav__brand" href="index.html">Akbota Abylkakova</a>
-        <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria-label aria-label="menu">
+        <button class="nav__toggle" id="nav-toggle" data-testid="menu" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria-label aria-label="menu">
           <span class="nav__toggle-bar" aria-hidden="true"></span>
           <span class="nav__toggle-bar" aria-hidden="true"></span>
           <span class="nav__toggle-bar" aria-hidden="true"></span>
@@ -32,11 +32,11 @@
             <li><a href="contact.html" data-i18n>nav_contact</a></li>
           </ul>
           <div class="lang-switch" role="group" data-i18n-aria-label aria-label="language">
-            <button class="lang-switch__btn" type="button" data-lang="kk">KK</button>
-            <button class="lang-switch__btn" type="button" data-lang="ru">RU</button>
-            <button class="lang-switch__btn" type="button" data-lang="en">EN</button>
-            <button class="lang-switch__btn" type="button" data-lang="tr">TR</button>
-            <button class="lang-switch__btn" type="button" data-lang="fr">FR</button>
+            <button class="lang-switch__btn" type="button" data-lang="kk" data-testid="lang-kk">KK</button>
+            <button class="lang-switch__btn" type="button" data-lang="ru" data-testid="lang-ru">RU</button>
+            <button class="lang-switch__btn" type="button" data-lang="en" data-testid="lang-en">EN</button>
+            <button class="lang-switch__btn" type="button" data-lang="tr" data-testid="lang-tr">TR</button>
+            <button class="lang-switch__btn" type="button" data-lang="fr" data-testid="lang-fr">FR</button>
           </div>
         </div>
       </nav>
@@ -50,7 +50,7 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section" data-section="subjects">
         <div class="container">
           <div class="subject-list">
             <article class="subject reveal">
@@ -100,6 +100,34 @@
             <article class="subject reveal">
               <h2 class="subject__name" data-i18n>sub_12</h2>
               <p class="subject__desc" data-i18n>sub_12_desc</p>
+            </article>
+          </div>
+
+          <h2 class="section__heading reveal" data-i18n>skl_current</h2>
+          <div class="subject-list">
+            <article class="subject reveal">
+              <h2 class="subject__name" data-i18n>sub_14</h2>
+              <p class="subject__desc" data-i18n>sub_14_desc</p>
+            </article>
+            <article class="subject reveal">
+              <h2 class="subject__name" data-i18n>sub_15</h2>
+              <p class="subject__desc" data-i18n>sub_15_desc</p>
+            </article>
+            <article class="subject reveal">
+              <h2 class="subject__name" data-i18n>sub_16</h2>
+              <p class="subject__desc" data-i18n>sub_16_desc</p>
+            </article>
+            <article class="subject reveal">
+              <h2 class="subject__name" data-i18n>sub_17</h2>
+              <p class="subject__desc" data-i18n>sub_17_desc</p>
+            </article>
+            <article class="subject reveal">
+              <h2 class="subject__name" data-i18n>sub_18</h2>
+              <p class="subject__desc" data-i18n>sub_18_desc</p>
+            </article>
+            <article class="subject reveal">
+              <h2 class="subject__name" data-i18n>sub_19</h2>
+              <p class="subject__desc" data-i18n>sub_19_desc</p>
             </article>
           </div>
         </div>
