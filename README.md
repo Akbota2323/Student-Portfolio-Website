@@ -26,7 +26,7 @@ cd src
 python -m http.server 8080
 # open http://localhost:8080/index.html
 ```
-Opening `index.html` directly from the disk does not work for translations, because the browser blocks `fetch` of the JSON files; use a local server or the hosted site.
+Opening `index.html` directly from the disk shows only English; other languages do not work, because the browser blocks `fetch` of the JSON files; use a local server or the hosted site.
 
 To deploy, upload the contents of `src/` into `htdocs/` on the hosting (see `docs/06_deployment.md`).
 
