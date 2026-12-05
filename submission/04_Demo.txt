@@ -1,0 +1,4 @@
+URL: https://akbota-portfolio.free.nf/
+Commit: v1.0
+Test credentials: not required
+Known limitations: Interests page has no photos yet; Turkish and French texts are not checked by a native speaker; no contact form.
