@@ -1,0 +1,32 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch the site language on every main page,high,1
+FR-02,FR,,Site is available in Kazakh Russian and English,high,1
+FR-03,FR,,Site shows education: school and university with years,high,2
+FR-04,FR,,Site lists subjects including the current semester and electives,medium,2
+FR-05,FR,,Site presents study projects with a short description,high,1
+FR-06,FR,,Site lists skills grouped by category,medium,1
+FR-07,FR,,Site shows interests and extracurricular activities,medium,2
+FR-08,FR,,Site gives a safe contact method and a privacy note,high,1
+FR-09,FR,,Site is also available in Turkish and French,low,2
+NFR-01,NFR,,Every page works at 375 px width without horizontal scrolling,high,1
+NFR-02,NFR,,Site and all assets are served over HTTPS and contain no http:// links,high,3
+NFR-03,NFR,,Every image has alt text and navigation can be used with a keyboard,medium,2
+NFR-04,NFR,,Repository and site contain no secrets or private data,high,1
+NFR-05,NFR,,Every page has a charset a viewport tag and a meaningful title,medium,1
+NFR-06,NFR,,Every translation key exists in all five language files,high,2
+NFR-07,NFR,,Site has no missing files and no broken links,high,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+US-02,US,FR-02,As a visitor I want to read the site in Kazakh and in English,high,1
+US-03,US,FR-03,As a lecturer I want to see where and when the student studied,high,2
+US-04,US,FR-05,As a recruiter I want to see the student's projects,high,1
+US-05,US,FR-08,As a visitor I want to contact the student without seeing private data,high,1
+US-06,US,NFR-01,As a visitor with a phone I want the site to fit my screen,high,1
+US-07,US,FR-04,As a lecturer I want to see the subjects the student takes now,medium,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text is Russian and html lang is ru",high,1
+AC-02,AC,US-01,"Given any main page, When I reload after selecting RU, Then the page stays in Russian",high,1
+AC-03,AC,US-02,"Given any main page, When I select KK or EN, Then all visible text is in that language and html lang is kk or en",high,1
+AC-04,AC,US-03,"Given the Education page, When I open it, Then I see the school with years 2013-2024 and the university with years 2024-2028",high,2
+AC-05,AC,US-04,"Given the Projects page, When I open it, Then I see five course projects each with a title and description and links to the GitHub repositories where they exist",high,1
+AC-06,AC,US-05,"Given the Contact page, When I open it, Then I see a university e-mail and GitHub link and a privacy note and no phone number or address",high,1
+AC-07,AC,US-06,"Given a 375 px wide screen, When I open any page, Then there is no horizontal scrolling and the menu button opens the menu",high,1
+AC-08,AC,US-07,"Given the Subjects page, When I open it, Then I see a separate block with the 5th semester subjects and two electives",medium,2

@@ -1,0 +1,18 @@
+flowchart LR
+  V([Visitor])
+  O([Owner Akbota])
+  subgraph Site[Personal website]
+    U1(Read about the student)
+    U2(Switch language kk ru en tr fr)
+    U3(Browse projects and skills)
+    U4(Open contact e-mail or GitHub)
+    U5(Edit text in JSON files)
+    U6(Upload files to hosting)
+  end
+  V --> U1
+  V --> U2
+  V --> U3
+  V --> U4
+  O --> U5
+  O --> U6
+  U1 -. includes .-> U2

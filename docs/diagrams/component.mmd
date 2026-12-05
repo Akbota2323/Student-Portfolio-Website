@@ -1,0 +1,18 @@
+flowchart TB
+  subgraph Browser
+    P[HTML pages x8]
+    C[css/style.css]
+    M[js/main.js menu and reveal]
+    I[js/i18n.js language logic]
+    LS[(localStorage portfolio-lang)]
+  end
+  subgraph Server[InfinityFree htdocs]
+    J[i18n/kk ru en tr fr .json]
+    A[assets favicon and images]
+  end
+  P --> C
+  P --> M
+  P --> I
+  I --> LS
+  I -->|fetch| J
+  P --> A

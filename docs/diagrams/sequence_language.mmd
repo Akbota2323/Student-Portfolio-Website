@@ -1,0 +1,19 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser page
+  participant I as js/i18n.js
+  participant S as Web server
+  participant L as localStorage
+  V->>B: Open page
+  B->>I: Page loaded
+  I->>L: Read portfolio-lang
+  L-->>I: ru or nothing
+  I->>S: GET i18n/ru.json (or en.json by default)
+  S-->>I: JSON texts
+  I->>B: Fill data-i18n elements, set html lang, title
+  V->>B: Click button EN
+  B->>I: Language EN chosen
+  I->>S: GET i18n/en.json
+  S-->>I: JSON texts
+  I->>L: Save portfolio-lang = en
+  I->>B: Replace texts, html lang = en
