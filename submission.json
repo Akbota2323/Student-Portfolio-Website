@@ -1,0 +1,17 @@
+{
+  "student_id": "24B031599",
+  "full_name": "Abylkakova Akbota",
+  "group": "",
+  "site_url": "https://",
+  "repo_url": "https://github.com/Akbota2323/tsis01-24B031599",
+  "release_tag": "v1.0",
+  "vibe_platform": "Bolt.new",
+  "vibe_project_url": "https://student-portfolio-we-zl5f.bolt.host",
+  "languages": ["kk", "ru", "en", "tr", "fr"],
+  "has_auth": false,
+  "known_limitations": [
+    "Interests page has no photos yet",
+    "Turkish and French texts were produced with AI help and are not checked by a native speaker",
+    "No contact form: contact is by university e-mail and GitHub link only"
+  ]
+}
