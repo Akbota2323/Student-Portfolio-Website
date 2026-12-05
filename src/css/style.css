@@ -1,23 +1,23 @@
 /*
  * Akbota Abylkakova — personal portfolio
  * Single stylesheet for all pages.
- * Palette: calm blue-grey neutrals with a single deep-blue accent.
+ * Palette: soft lilac-grey neutrals with a single purple accent.
  * Spacing follows an 8px scale.
  */
 
 :root {
   /* Colours */
-  --color-bg: #f7f8fa;
+  --color-bg: #f8f6fd;
   --color-surface: #ffffff;
-  --color-text: #1f2933;
-  --color-text-soft: #52606d;
-  --color-heading: #10243e;
-  --color-border: #e4e7eb;
-  --color-accent: #1f5eff;
-  --color-accent-hover: #1a4fd6;
-  --color-accent-soft: #eaf0ff;
-  --color-footer-bg: #10243e;
-  --color-footer-text: #d9e2ec;
+  --color-text: #2b2540;
+  --color-text-soft: #5a5370;
+  --color-heading: #2a1658;
+  --color-border: #e7e0f4;
+  --color-accent: #6a3fd1;
+  --color-accent-hover: #5731b5;
+  --color-accent-soft: #f0e9fd;
+  --color-footer-bg: #2a1658;
+  --color-footer-text: #e6defa;
 
   /* Spacing (8px scale) */
   --space-1: 8px;
@@ -30,7 +30,7 @@
   /* Layout */
   --container-max: 1040px;
   --radius: 12px;
-  --shadow: 0 1px 2px rgba(16, 36, 62, 0.05), 0 4px 16px rgba(16, 36, 62, 0.06);
+  --shadow: 0 1px 2px rgba(42, 22, 88, 0.05), 0 4px 16px rgba(42, 22, 88, 0.06);
 
   /* Motion */
   --transition: 180ms ease;
@@ -230,7 +230,7 @@ a {
 .lang-switch__btn[aria-pressed="true"] {
   background: var(--color-surface);
   color: var(--color-heading);
-  box-shadow: 0 1px 2px rgba(16, 36, 62, 0.15);
+  box-shadow: 0 1px 2px rgba(42, 22, 88, 0.15);
 }
 
 /* ---------- Buttons ---------- */
@@ -318,7 +318,7 @@ a {
   width: 168px;
   height: 168px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--color-accent), #0b2a6b);
+  background: linear-gradient(135deg, var(--color-accent), #3b1a85);
   color: #ffffff;
   font-size: 3rem;
   font-weight: 700;
@@ -371,7 +371,7 @@ a {
 
 .card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 24px rgba(16, 36, 62, 0.1);
+  box-shadow: 0 6px 24px rgba(42, 22, 88, 0.1);
 }
 
 .card__meta {
@@ -630,4 +630,9 @@ a {
   height: auto;
   border-radius: calc(var(--radius) - 4px);
   background: var(--color-border);
+}
+
+/* Hide the page until translations are applied (class removed by js/i18n.js) */
+html.i18n-loading body {
+  visibility: hidden;
 }

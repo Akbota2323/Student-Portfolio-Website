@@ -3,35 +3,36 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>try{var l=localStorage.getItem("portfolio-lang");if(l&&l!=="en"){document.documentElement.classList.add("i18n-loading");}}catch(e){}</script>
     <title data-i18n-title>Contact | Akbota Abylkakova</title>
     <meta name="description" content="How to reach Akbota Abylkakova: email and GitHub, plus the site privacy statement." data-i18n-meta-description>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=20261204c">
   </head>
   <body>
-    <a class="skip-link" href="#main" data-i18n>skip_link</a>
+    <a class="skip-link" href="#main" data-i18n="skip_link">Skip to main content</a>
 
     <header class="site-header">
       <nav class="nav" aria-label="Main navigation">
         <a class="nav__brand" href="index.html">Akbota Abylkakova</a>
-        <button class="nav__toggle" id="nav-toggle" data-testid="menu" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria-label aria-label="menu">
+        <button class="nav__toggle" id="nav-toggle" data-testid="menu" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria-label="menu" aria-label="Menu">
           <span class="nav__toggle-bar" aria-hidden="true"></span>
           <span class="nav__toggle-bar" aria-hidden="true"></span>
           <span class="nav__toggle-bar" aria-hidden="true"></span>
-          <span class="sr-only" data-i18n>menu</span>
+          <span class="sr-only" data-i18n="menu">Menu</span>
         </button>
         <div class="nav__panel" id="nav-menu">
           <ul class="nav__links">
-            <li><a href="index.html" data-i18n>nav_home</a></li>
-            <li><a href="education.html" data-i18n>nav_education</a></li>
-            <li><a href="subjects.html" data-i18n>nav_subjects</a></li>
-            <li><a href="projects.html" data-i18n>nav_projects</a></li>
-            <li><a href="skills.html" data-i18n>nav_skills</a></li>
-            <li><a href="interests.html" data-i18n>nav_interests</a></li>
-            <li><a href="plans.html" data-i18n>nav_plans</a></li>
-            <li><a href="contact.html" data-i18n>nav_contact</a></li>
+            <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="education.html" data-i18n="nav_education">Education</a></li>
+            <li><a href="subjects.html" data-i18n="nav_subjects">Subjects</a></li>
+            <li><a href="projects.html" data-i18n="nav_projects">Projects</a></li>
+            <li><a href="skills.html" data-i18n="nav_skills">Skills</a></li>
+            <li><a href="interests.html" data-i18n="nav_interests">Interests</a></li>
+            <li><a href="plans.html" data-i18n="nav_plans">Plans</a></li>
+            <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
           </ul>
-          <div class="lang-switch" role="group" data-i18n-aria-label aria-label="language">
+          <div class="lang-switch" role="group" data-i18n-aria-label="language" aria-label="Language">
             <button class="lang-switch__btn" type="button" data-lang="kk" data-testid="lang-kk">KK</button>
             <button class="lang-switch__btn" type="button" data-lang="ru" data-testid="lang-ru">RU</button>
             <button class="lang-switch__btn" type="button" data-lang="en" data-testid="lang-en">EN</button>
@@ -45,8 +46,8 @@
     <main id="main">
       <section class="page-head">
         <div class="container">
-          <h1 class="reveal" data-i18n>cnt_h1</h1>
-          <p class="page-head__lead reveal" data-i18n>cnt_lead</p>
+          <h1 class="reveal" data-i18n="cnt_h1">Contact</h1>
+          <p class="page-head__lead reveal" data-i18n="cnt_lead">The simplest ways to reach me.</p>
         </div>
       </section>
 
@@ -54,18 +55,18 @@
         <div class="container">
           <div class="contact-list">
             <div class="contact-item reveal">
-              <h2 data-i18n>cnt_email_label</h2>
+              <h2 data-i18n="cnt_email_label">Email</h2>
               <a class="contact-link" href="mailto:a_abylkakova@kbtu.kz">a_abylkakova@kbtu.kz</a>
             </div>
             <div class="contact-item reveal">
-              <h2 data-i18n>cnt_github_label</h2>
+              <h2 data-i18n="cnt_github_label">GitHub</h2>
               <a class="contact-link" href="https://github.com/Akbota2323" target="_blank" rel="noopener noreferrer">GitHub — Akbota2323 (Botaa)</a>
             </div>
           </div>
 
           <div class="privacy-note reveal" data-section="privacy">
-            <h2 data-i18n>cnt_privacy_title</h2>
-            <p data-i18n>cnt_privacy_text</p>
+            <h2 data-i18n="cnt_privacy_title">Privacy</h2>
+            <p data-i18n="cnt_privacy_text">This site publishes only public information. It collects no personal data and uses no cookies, except for saving your chosen language in your browser.</p>
           </div>
         </div>
       </section>
@@ -73,12 +74,12 @@
 
     <footer class="site-footer">
       <div class="container footer__inner">
-        <p data-i18n>footer_line</p>
-        <p class="footer__lang-note" data-i18n>footer_privacy_note</p>
+        <p data-i18n="footer_line">Akbota Abylkakova — Information Systems student at KBTU, Almaty.</p>
+        <p class="footer__lang-note" data-i18n="footer_privacy_note">No cookies or personal data — only your chosen language is saved in your browser.</p>
       </div>
     </footer>
 
-    <script src="js/i18n.js"></script>
-    <script src="js/main.js"></script>
+    <script src="js/i18n.js?v=20261204c"></script>
+    <script src="js/main.js?v=20261204c"></script>
   </body>
 </html>
